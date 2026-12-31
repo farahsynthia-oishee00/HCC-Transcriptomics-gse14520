@@ -1,7 +1,7 @@
 # Transcriptomic Profiling of Hepatocellular Carcinoma (GSE14520)
 
 ## Overview
-This project analyzes gene expression differences between Hepatocellular Carcinoma (HCC) and healthy adjacent liver tissue using the public NCBI GEO dataset **GSE14520** (`214` matched patients; `428` total samples). As a medical graduate interested in bioinformatics and clinical pharmacology, I built this R pipeline to find key genes driving tumor growth, see which normal liver functions are lost, check survival outcomes, and examine how HCC affects drug-metabolizing enzymes.
+This project analyzes gene expression differences between Hepatocellular Carcinoma (HCC) and healthy adjacent liver tissue using the public NCBI GEO dataset **GSE14520** (`214` matched patients; `428` total samples). As a medical graduate interested in bioinformatics and clinical pharmacology, I built this R pipeline to find key genes driving tumor growth, see which normal liver functions are lost, check survival outcomes, and examine how HCC affects drug-metabolizing enzymes- covering 13,050 tested genes (322 DEGs at |log2FC| > 1.5 and FDR < 0.05), 169 enriched GO biological processes, unadjusted median-split overall survival (PTTG1), within-cohort ROC checks (PTTG1 vs. CYP1A2), and candidate cancer/drug-metabolism gene profiling (CYP3A4, CYP2B6, and ESR1).
 
 ---
 
@@ -74,5 +74,7 @@ This project analyzes gene expression differences between Hepatocellular Carcino
 ## Files in This Repository
 * `Transcriptomic profiling of HCC.R`: Full R script that downloads GSE14520, runs the analysis, and creates all figures and tables.
 * `Figure1_Volcano_Plot.png` to `Figure6_Candidate_Gene_Expression.png`: Output plots (`300 dpi`).
+* Top_50_DEGs.csv, GO_Enrichment_Results.csv, Candidate_Gene_Results.csv: Result tables.
+sessionInfo.txt: R version and package details for reproducibility.
 * `Top_50_DEGs.csv`, `GO_Enrichment_Results.csv`, `Candidate_Gene_Results.csv`: Result tables.
 *
