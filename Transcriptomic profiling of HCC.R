@@ -1,24 +1,7 @@
 # ==============================================================
 # PROJECT: Transcriptomic Profiling of Hepatocellular Carcinoma
 # DATASET: GSE14520
-# LEVEL: Beginner - Intermediate
 # AUTHOR: Farah Synthia Oishee
-#
-# Main objectives:
-# 1. Differential Gene Expression
-# 2. Volcano Plot
-# 3. Heatmap
-# 4. GO Biological Process Enrichment
-# 5. Kaplan-Meier Survival Analysis
-# 6. ROC Curve Analysis
-# 7. Candidate Gene Expression Analysis
-#
-# Survival analysis:
-# Unadjusted median expression split.
-# No post-hoc cutoff optimization.
-# ==============================================================
-
-
 # ==============================================================
 # 0. INSTALL AND LOAD PACKAGES
 # ==============================================================
